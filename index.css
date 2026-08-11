@@ -1,0 +1,218 @@
+/* =========================
+   CONFIGURACIÓN GENERAL
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #111;
+    color: white;
+}
+
+
+/* =========================
+   ENCABEZADO
+========================= */
+
+header {
+    width: 100%;
+    min-height: 80px;
+
+    background-color: #111;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 10px 7%;
+}
+
+
+/* LOGO */
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+.logo h1 {
+    color: white;
+    font-size: 28px;
+}
+
+
+/* =========================
+   MENÚ
+========================= */
+
+nav ul {
+    display: flex;
+
+    list-style: none;
+
+    gap: 25px;
+}
+
+nav ul li a {
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 16px;
+
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #e10600;
+}
+
+
+/* =========================
+   FONDO PRINCIPAL
+========================= */
+
+.hero {
+    width: 100%;
+
+    height: calc(100vh - 80px);
+
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.50),
+            rgba(0, 0, 0, 0.50)
+        ),
+        url("img/fondo.png");
+
+    background-size: cover;
+
+    background-position: center;
+
+    background-repeat: no-repeat;
+
+    display: flex;
+
+    align-items: center;
+
+    padding: 0 8%;
+}
+
+
+/* =========================
+   TEXTO PRINCIPAL
+========================= */
+
+.hero-texto {
+    max-width: 600px;
+}
+
+.hero-texto h2 {
+    font-size: 48px;
+
+    margin-bottom: 20px;
+}
+
+.hero-texto p {
+    font-size: 19px;
+
+    line-height: 1.6;
+
+    margin-bottom: 30px;
+}
+
+
+/* =========================
+   BOTÓN
+========================= */
+
+.boton {
+    display: inline-block;
+
+    background-color: #e10600;
+
+    color: white;
+
+    padding: 13px 28px;
+
+    border-radius: 5px;
+
+    text-decoration: none;
+
+    font-size: 16px;
+
+    transition: 0.3s;
+}
+
+.boton:hover {
+    background-color: #b80500;
+}
+
+
+/* =========================
+   PIE DE PÁGINA
+========================= */
+
+footer {
+    height: 60px;
+
+    background-color: #111;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+}
+
+footer p {
+    font-size: 14px;
+
+    color: #ccc;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 800px) {
+
+    header {
+        flex-direction: column;
+
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+
+        justify-content: center;
+
+        gap: 15px;
+    }
+
+    .hero {
+        text-align: center;
+
+        justify-content: center;
+
+        padding: 30px;
+    }
+
+    .hero-texto h2 {
+        font-size: 36px;
+    }
+
+}
